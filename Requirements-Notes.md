@@ -31,6 +31,7 @@ Each stakeholder, system, and system element requirement shall possess the follo
 * Verifiable
 * Correct
 * Conforming
+
 (ISO p. 13 5.2.5)
 
 ## Requirements language criteria
